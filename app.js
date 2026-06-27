@@ -50,8 +50,8 @@ function maxOfThree(num1,num2,num3){
 console.log('Exercise 6 Result:', maxOfThree(5, 10, 8));
 
 //ex7
-function calculateTip(Amount, perc){
-    return Amount % perc
+function calculateTip(Amount, tip){
+    return Amount *(tip/100)
 }
 console.log('Exercise 7 Result:', calculateTip(50, 20));
 
